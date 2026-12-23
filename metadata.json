@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Sofía Morales — Tarjeta Digital",
+  "description": "Tarjeta de presentación digital de la Dra. Sofía Morales, Fisioterapeuta y Rehabilitación en Clínica Vida Activa (Ciudad de Guatemala, zona 10).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

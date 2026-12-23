@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --color-clinical: #0F3D5E;
+  --color-clinical-deep: #09263B;
+  --color-clinical-soft: #165573;
+  --color-teal-brand: #138A8A;
+  --color-teal-brand-hover: #0F7373;
+  --color-teal-brand-active: #0B5C5C;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #0F3D5E;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100svh;
+    background-color: #0F3D5E;
+    color: #0F2537;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+}
+
+.clinical-canvas {
+  background-color: #0F3D5E;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(19, 138, 138, 0.28) 0%, transparent 65%),
+    radial-gradient(ellipse 65% 45% at 85% 100%, rgba(30, 102, 138, 0.35) 0%, transparent 70%),
+    linear-gradient(160deg, #0A2A42 0%, #0F3D5E 52%, #134E6A 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
